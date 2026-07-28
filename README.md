@@ -29,7 +29,7 @@
  <h2 align="center">🌱  I am learning these:</h2>
  <h3>🔮 Apache Spark | 80%</h3> <img src="https://github.com/AmirRezaiee/AmirRezaiee/blob/main/image/bar.png?raw=true" height="16px" width="900px">
  <h3>🔮 Apache Kafka | 75%</h3><img src="https://github.com/AmirRezaiee/AmirRezaiee/blob/main/image/bar.png?raw=true" height="16px" width="800px">
- <h3>🔮 Apache Airflow | 70%</h3><img src="https://github.com/AmirRezaiee/AmirRezaiee/blob/main/image/bar.png?raw=true" height="16px" width="700px">
- <h3>🔮 Docker | 75%</h3><img src="https://github.com/AmirRezaiee/AmirRezaiee/blob/main/image/bar.png?raw=true" height="16px" width="600px">
- <h3>🔮 Azure/Fabric | 65%</h3><img src="https://github.com/AmirRezaiee/AmirRezaiee/blob/main/image/bar.png?raw=true" height="16px" width="400px">
+ <h3>🔮 Apache Airflow | 70%</h3><img src="https://github.com/AmirRezaiee/AmirRezaiee/blob/main/image/bar.png?raw=true" height="16px" width="750px">
+ <h3>🔮 Docker | 75%</h3><img src="https://github.com/AmirRezaiee/AmirRezaiee/blob/main/image/bar.png?raw=true" height="16px" width="800px">
+ <h3>🔮 Azure/Fabric | 65%</h3><img src="https://github.com/AmirRezaiee/AmirRezaiee/blob/main/image/bar.png?raw=true" height="16px" width="700px">
 
