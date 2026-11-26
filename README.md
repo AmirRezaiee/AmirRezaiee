@@ -1,6 +1,6 @@
 # Hi, I'm Amir Rezaei 👋
 
-<img src="https://user-images.githubusercontent.com/92677789/225840922-be39c3f6-2d50-4471-a7ec-fd1d0fc4c75e.svg" alt="GitHub contribution snake">
+<img src="https://github.com/AmirRezaiee/AmirRezaiee/blob/main/contribution-snake-fixed.svg?raw=true" alt="GitHub contribution snake">
 
 <h2 align="center">Data Engineering | Data Science | Microsoft Azure & Fabric | Georgia Tech OMSCS</h2>
 
